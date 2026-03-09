@@ -1,0 +1,51 @@
+JOHN DOE
+Email: john.doe@email.com
+Phone: (123) 456-7890
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 5 years of experience in full-stack web development.
+Proficient in Python, JavaScript, and React. Strong background in machine learning and data analysis.
+Passionate about building scalable applications and mentoring junior developers.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, TypeScript, Java, SQL
+Web Frameworks: Django, Flask, React, Node.js, Express
+Databases: PostgreSQL, MongoDB, Redis, Firebase
+Machine Learning: TensorFlow, Scikit-learn, Pandas, NumPy
+Cloud Platforms: AWS, Google Cloud
+DevOps: Docker, Kubernetes, Jenkins, GitHub Actions
+Tools: Git, Jira, Postman, VS Code
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer - Tech Corp (2022 - Present)
+- Developed full-stack web applications using Python and React
+- Led team of 3 junior developers in agile environment
+- Implemented machine learning models for data analysis
+- Deployed applications on AWS using Docker and Kubernetes
+- Improved application performance by 40% through optimization
+
+Software Engineer - StartUp Inc (2019 - 2022)
+- Built REST APIs using Flask and Django
+- Designed and maintained MongoDB databases
+- Implemented CI/CD pipelines using Jenkins
+- Developed frontend components using React
+- Participated in code reviews and technical documentation
+
+Junior Developer - Web Solutions (2018 - 2019)
+- Developed web applications using JavaScript and jQuery
+- Assisted in database design and SQL query optimization
+- Fixed bugs and maintained legacy code
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology (2018)
+
+CERTIFICATIONS
+AWS Certified Solutions Architect
+Certified Kubernetes Administrator
+
+PROJECTS
+- E-commerce Platform: Built full-stack application with Python, React, PostgreSQL
+- Data Analysis Dashboard: Created ML-powered analytics using TensorFlow and React
+- Microservices Architecture: Deployed containerized applications using Docker and Kubernetes

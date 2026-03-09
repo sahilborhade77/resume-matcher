@@ -1,0 +1,53 @@
+JOB POSTING: Senior Full-Stack Developer
+
+Company: Tech Innovations Inc.
+Location: Remote
+Salary: $120,000 - $150,000
+
+ABOUT THE ROLE
+We are seeking an experienced Senior Full-Stack Developer to join our growing team.
+You will work on cutting-edge web applications and lead technical initiatives.
+
+KEY RESPONSIBILITIES
+- Develop and maintain full-stack web applications
+- Design and implement REST APIs and microservices
+- Architect scalable database solutions
+- Lead code reviews and mentor junior developers
+- Collaborate with product and design teams
+- Implement CI/CD pipelines and DevOps practices
+- Optimize application performance and security
+
+REQUIRED SKILLS
+- 5+ years of software development experience
+- Strong proficiency in Python and JavaScript
+- Experience with React or similar frontend frameworks
+- Database design and SQL expertise
+- Experience with REST APIs and microservices
+- Git version control
+- Agile methodologies
+- Problem-solving and analytical skills
+- Excellent communication and teamwork abilities
+
+PREFERRED SKILLS
+- Experience with machine learning libraries (TensorFlow, Scikit-learn, Pandas)
+- Cloud platform experience (AWS, Google Cloud, Azure)
+- Docker and Kubernetes
+- TypeScript
+- Jenkins or similar CI/CD tools
+- NoSQL databases (MongoDB, Redis)
+- Leadership and mentoring experience
+
+EDUCATION
+- Bachelor's degree in Computer Science or related field
+- Or equivalent professional experience
+
+WHAT WE OFFER
+- Competitive salary
+- Health insurance and benefits
+- Remote work flexibility
+- Professional development opportunities
+- Collaborative team environment
+- Stock options
+
+HOW TO APPLY
+Submit your resume and a cover letter to: careers@techinnovations.com
