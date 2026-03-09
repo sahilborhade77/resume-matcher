@@ -1,11 +1,23 @@
 import streamlit as st
 from tempfile import NamedTemporaryFile
 import os
+import nltk
 
 from pdf_extractor import extract_text_from_pdf
 from text_preprocessing import preprocess_text
 from tfidf_vectorization import resume_job_tfidf, cosine_similarity_percentage
 from simple_skill_extractor import compare_skills
+
+# Ensure NLTK resources are available
+try:
+    nltk.data.find('tokenizers/punkt')
+except LookupError:
+    nltk.download('punkt')
+
+try:
+    nltk.data.find('corpora/stopwords')
+except LookupError:
+    nltk.download('stopwords')
 
 
 def get_text_from_uploaded_file(uploaded_file):
