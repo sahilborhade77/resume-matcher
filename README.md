@@ -5,7 +5,6 @@ An AI-powered tool that analyzes how well a resume matches a job description usi
 ![Python](https://img.shields.io/badge/Python-3.10-blue?style=flat&logo=python)
 ![NLP](https://img.shields.io/badge/NLP-TF--IDF-purple?style=flat)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red?style=flat&logo=streamlit)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat)
 
 ---
